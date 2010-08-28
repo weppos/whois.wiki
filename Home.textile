@@ -1,1 +1,11 @@
-Welcome to the whois wiki!
+h1. Whois
+
+h2. Table of Contents
+
+h2. More
+
+* "Homepage":http://www.ruby-whois.org
+* "Manual":http://www.ruby-whois.org/manual/
+* "API Documentation":http://www.ruby-whois.org/api/ (RDoc)
+* "Discussion Group":http://groups.google.com/group/ruby-whois
+
