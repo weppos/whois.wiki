@@ -1,8 +1,8 @@
 h1. Whois
 
-h2. Table of Contents
+h3. Table of Contents
 
-h2. More
+h3. More
 
 * "Homepage":http://www.ruby-whois.org
 * "Manual":http://www.ruby-whois.org/manual/
