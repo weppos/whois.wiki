@@ -1,7 +1,6 @@
-
 |_.                                     |_\1.          |_\2. Domain             |_\2. Referral                      |_\3. Status                             |_\3. Dates                                  |_\1. Registrar  |_\3. Contacts                         |_\1. Nameserver  |
 |_.                                     |_. Disclaimer |_. domain |_. domain_id |_. referral_whois |_. referral_url |_. status |_. available? |_. supported? |_. created_on |_. updated_on |_. expires_on |_. registrar    |_. registrant |_. admin |_. technical |_. nameservers   |
-|jobswhois.verisign-grs.com             ||
+|jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y |  |  |  | Y |
 |saudinic.net.sa                        ||
 |whois.adamsnames.tc                    ||
 |whois.aeda.net.ae                      ||
@@ -17,7 +16,7 @@
 |whois.centralnic.net                   ||
 |whois.cira.ca                          ||
 |whois.cnnic.cn                         ||
-|whois.cnnic.net.cn                     ||
+|   whois.cnnic.net.cn                  |\16. |
 |whois.crsnic.net                       ||
 |whois.denic.de                         ||
 |whois.dk-hostmaster.dk                 ||
