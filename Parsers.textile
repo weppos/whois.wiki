@@ -1,6 +1,6 @@
 |_.                                     |_\1.          |_\2. Domain             |_\2. Referral                      |_\3. Status                             |_\3. Dates                                  |_\1. Registrar  |_\3. Contacts                         |_\1. Nameserver  |
 |_.                                     |_. Disclaimer |_. domain |_. domain_id |_. referral_whois |_. referral_url |_. status |_. available? |_. supported? |_. created_on |_. updated_on |_. expires_on |_. registrar    |_. registrant |_. admin |_. technical |_. nameservers   |
-|jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y |  |  |  | Y |
+|jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |saudinic.net.sa                        ||
 |whois.adamsnames.tc                    ||
 |whois.aeda.net.ae                      ||
@@ -24,7 +24,7 @@
 |whois.dns.lu                           ||
 |whois.dns.pt                           ||
 |whois.domain-registry.nl               ||
-|whois.domainregistry.ie                ||
+|whois.domainregistry.ie                | . | . | . | . | . | Y[1] | Y | Y | N | N | Y | . | . | . | . | Y |
 |whois.domreg.lt                        ||
 |whois.dot.tk                           ||
 |whois.dotmobiregistry.net              ||
@@ -98,3 +98,5 @@
 |whois.tonic.to                         ||
 |whois.za.net                           ||
 |whois.za.org                           ||
+
+fn1. Not Standard.
