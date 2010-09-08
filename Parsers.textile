@@ -20,7 +20,7 @@
 |whois.crsnic.net                       ||
 |whois.denic.de                         ||
 |whois.dk-hostmaster.dk                 ||
-|whois.dns.be                           ||
+|whois.dns.be                           | . | . | . | . | . | Y[1] | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dns.lu                           ||
 |whois.dns.pt                           ||
 |whois.domain-registry.nl               ||
