@@ -70,7 +70,7 @@
 |whois.nic.name                         ||
 |whois.nic.net.sa                       ||
 |whois.nic.nu                           ||
-|whois.nic.or.kr                        ||
+|whois.nic.or.kr                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.org.uy                       ||
 |whois.nic.st                           ||
 |whois.nic.sn                           ||
