@@ -18,7 +18,7 @@
 |whois.cnnic.cn                         ||
 |   whois.cnnic.net.cn                  |\16. |
 |whois.crsnic.net                       ||
-|whois.denic.de                         ||
+|whois.denic.de                         | Y | Y | N | . | . | Y[1] | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.dk-hostmaster.dk                 ||
 |whois.dns.be                           | . | . | . | . | . | Y[1] | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dns.lu                           ||
