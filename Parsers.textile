@@ -72,6 +72,7 @@
 |whois.nic.nu                           ||
 |whois.nic.or.kr                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.org.uy                       ||
+|whois.nic.priv.at                      | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | N |
 |whois.nic.st                           ||
 |whois.nic.sn                           ||
 |whois.nic.tel                          ||
