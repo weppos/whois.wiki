@@ -52,7 +52,7 @@
 |whois.nic.cd                           ||
 |whois.nic.ch                           ||
 |whois.nic.coop                         ||
-|whois.nic.or.kr                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.cx                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ec                           ||
 |whois.nic.fr                           ||
 |whois.nic.gl                           ||
