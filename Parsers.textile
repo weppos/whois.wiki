@@ -17,6 +17,7 @@
 |whois.cira.ca                          ||
 |whois.cnnic.cn                         ||
 |   whois.cnnic.net.cn                  |\16. |
+|whois.co.ca                            | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.co.ug                            | . | . | . | . | . | Y[1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.crsnic.net                       ||
 |whois.denic.de                         | Y | Y | N | . | . | Y[1] | Y | Y | N | Y | N | . | . | . | . | Y |
