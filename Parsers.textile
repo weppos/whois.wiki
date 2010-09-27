@@ -48,6 +48,7 @@
 |whois.nic.asia                         ||
 |whois.nic.am                           ||
 |whois.nic.at                           ||
+|whois.nic.bo                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | N |
 |whois.nic.cc                           ||
 |whois.nic.cd                           ||
 |whois.nic.ch                           ||
