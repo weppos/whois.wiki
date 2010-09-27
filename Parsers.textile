@@ -68,7 +68,7 @@
 |whois.nic.ly                           ||
 |whois.nic.mu                           ||
 |whois.nic.mx                           ||
-|whois.nic.name                         ||
+|whois.nic.name                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.net.sa                       ||
 |whois.nic.nu                           ||
 |whois.nic.or.kr                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
