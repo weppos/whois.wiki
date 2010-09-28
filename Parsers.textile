@@ -45,7 +45,7 @@
 |whois.netcom.cm                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic-se.se                        ||
 |whois.nic.ac                           ||
-|whois.nic.af                           | . | . | . | . | . | Y[1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.af                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ag                           ||
 |whois.nic.as                           ||
 |whois.nic.asia                         ||
