@@ -42,6 +42,7 @@
 |whois.meregistry.net                   ||
 |whois.museum                           ||
 |whois.net.ua                           ||
+|whois.netcom.cm                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic-se.se                        ||
 |whois.nic.ac                           ||
 |whois.nic.af                           ||
