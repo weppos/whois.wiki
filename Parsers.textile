@@ -1,7 +1,6 @@
 |_.                                     |_\1.          |_\2. Domain             |_\2. Referral                      |_\3. Status                             |_\3. Dates                                  |_\1. Registrar  |_\3. Contacts                         |_\1. Nameserver  |
 |_.                                     |_. Disclaimer |_. domain |_. domain_id |_. referral_whois |_. referral_url |_. status |_. available? |_. supported? |_. created_on |_. updated_on |_. expires_on |_. registrar    |_. registrant |_. admin |_. technical |_. nameservers   |
 |jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
-|saudinic.net.sa                        ||
 |whois.adamsnames.tc                    ||
 |whois.aeda.net.ae                      ||
 |whois.aero                             ||
@@ -16,7 +15,7 @@
 |whois.centralnic.net                   ||
 |whois.cira.ca                          ||
 |whois.cnnic.cn                         ||
-|   whois.cnnic.net.cn                  |\16. |
+|\_ whois.cnnic.net.cn                  |\16. |
 |whois.co.ca                            | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.co.ug                            | . | . | . | . | . | Y[1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.crsnic.net                       ||
@@ -77,6 +76,7 @@
 |whois.nic.mx                           ||
 |whois.nic.name                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.net.sa                       ||
+|\_ saudinic.net.sa                     |\16. |
 |whois.nic.nu                           ||
 |whois.nic.or.kr                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.org.uy                       ||
