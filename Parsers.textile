@@ -8,7 +8,7 @@
 |whois.afilias-grs.info                 ||
 |whois.afilias.info                     ||
 |whois.ai                               ||
-|whois.arnes.si                         ||
+|whois.arnes.si                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.audns.net.au                     ||
 |whois.ausregistry.net.au               ||
 |whois.biz                              ||
