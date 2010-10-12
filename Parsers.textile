@@ -33,6 +33,7 @@
 |whois.eenet.ee                         ||
 |whois.eu.org                           ||
 |whois.eu                               ||
+|whois.ficora.fi                        | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.hkdnr.net.hk                     ||
 |whois.iana.org                         ||
 |whois.in.ua                            ||
