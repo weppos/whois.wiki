@@ -107,6 +107,7 @@
 |whois.samoanic.ws                      ||
 |whois.srs.net.nz                       ||
 |whois.tonic.to                         ||
+|whois.usp.ac.fj                        | . | . | . | . | . | Y | Y | Y | N | N | Y | . | . | . | . | Y |
 |whois.za.net                           ||
 |whois.za.org                           ||
 
