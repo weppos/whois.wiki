@@ -39,6 +39,7 @@
 |whois.iana.org                         ||
 |whois.in.ua                            ||
 |whois.isnic.is                         ||
+|whois.isoc.org.il                      | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.jprs.jp                          ||
 |whois.meregistry.net                   ||
 |whois.museum                           ||
