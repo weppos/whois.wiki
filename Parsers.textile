@@ -97,7 +97,7 @@
 |whois.nic.uz                           ||
 |whois.nic.ve                           ||
 |whois.norid.no                         ||
-|whois.pandi.or.id                      ||
+|whois.pandi.or.id                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.publicinterestregistry.net       ||
 |whois.register.bg                      ||
 |whois.registro.br                      ||
