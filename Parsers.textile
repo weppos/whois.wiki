@@ -42,6 +42,7 @@
 |whois.isoc.org.il                      | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.je                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.jprs.jp                          ||
+|whois.kenic.or.ke                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.meregistry.net                   ||
 |whois.museum                           ||
 |whois.net.ua                           ||
