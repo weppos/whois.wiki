@@ -58,7 +58,7 @@
 |whois.nic.bo                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | N |
 |whois.nic.cc                           ||
 |whois.nic.cd                           ||
-|whois.nic.ch                           ||
+|whois.nic.ch                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.nic.ck                           | . | . | . | . | . | Y | Y | Y | N | Y | Y | . | . | . | . | Y |
 |whois.nic.cl                           | . | . | . | . | . | Y | Y | Y | N | . | N | . | . | . | . | Y |
 |whois.nic.coop                         ||
