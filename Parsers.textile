@@ -78,6 +78,7 @@
 |whois.nic.it                           ||
 |whois.nic.kz                           ||
 |whois.nic.la                           ||
+|whois.nic.li                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.nic.lv                           ||
 |whois.nic.ly                           ||
 |whois.nic.mu                           ||
