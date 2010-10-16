@@ -68,7 +68,7 @@
 |whois.nic.ec                           ||
 |whois.nic.fr                           ||
 |whois.nic.gl                           ||
-|whois.nic.gov                          ||
+|whois.nic.gov                          | . | . | . | . | . | Y[1] | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.gs                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ht                           ||
 |whois.nic.hu                           ||
