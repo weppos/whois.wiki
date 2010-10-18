@@ -3,7 +3,7 @@
 |jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.adamsnames.tc                    | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.aeda.net.ae                      ||
-|whois.aero                             ||
+|whois.aero                             | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.afilias-grs.info                 ||
 |whois.afilias.info                     ||
 |whois.ai                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
