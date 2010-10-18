@@ -6,7 +6,7 @@
 |whois.aero                             ||
 |whois.afilias-grs.info                 ||
 |whois.afilias.info                     ||
-|whois.ai                               ||
+|whois.ai                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.arnes.si                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.audns.net.au                     ||
 |whois.ausregistry.net.au               ||
