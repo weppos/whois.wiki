@@ -2,7 +2,7 @@
 |_.                                     |_. Disclaimer |_. domain |_. domain_id |_. referral_whois |_. referral_url |_. status |_. available? |_. supported? |_. created_on |_. updated_on |_. expires_on |_. registrar    |_. registrant |_. admin |_. technical |_. nameservers   |
 |jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.adamsnames.tc                    | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
-|whois.aeda.net.ae                      ||
+|whois.aeda.net.ae                      | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.aero                             | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.afilias-grs.info                 ||
 |whois.afilias.info                     ||
