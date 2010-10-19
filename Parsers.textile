@@ -8,7 +8,7 @@
 |whois.afilias.info                     ||
 |whois.ai                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.arnes.si                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
-|whois.audns.net.au                     ||
+|whois.audns.net.au                     | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.ausregistry.net.au               ||
 |whois.biz                              ||
 |whois.cat                              ||
