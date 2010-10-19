@@ -103,20 +103,20 @@
 |whois.nic.ve                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.norid.no                         | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | . |
 |whois.pandi.or.id                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.publicinterestregistry.net       ||
-|whois.register.bg                      ||
-|whois.registro.br                      ||
-|whois.registry.in                      ||
-|whois.registrypro.pro                  ||
-|whois.ripe.net                         ||
-|whois.ripn.net                         ||
-|whois.rotld.ro                         ||
-|whois.samoanic.ws                      ||
-|whois.srs.net.nz                       ||
-|whois.tonic.to                         ||
+|whois.publicinterestregistry.net [3]   | Y | Y | Y | Y | Y | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.register.bg                      | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.registro.br                      | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
+|whois.registry.in [2]                  | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
+|whois.registrypro.pro                  | . | . | . | . | . | Y[1] | Y | Y | N | N | N | . | . | . | . | Y |
+|whois.ripe.net                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
+|whois.ripn.net                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.rotld.ro                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
+|whois.samoanic.ws [2]                  | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.srs.net.nz [2]                   | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.tonic.to [3]                     | N | N | N | N | N | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.usp.ac.fj                        | . | . | . | . | . | Y | Y | Y | N | N | Y | . | . | . | . | Y |
-|whois.za.net                           ||
-|whois.za.org                           ||
+|whois.za.net                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
+|whois.za.org                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 
 fn1. Not Standard.
 fn2. Tests Not Standard.
