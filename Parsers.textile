@@ -4,8 +4,8 @@
 |whois.adamsnames.tc                    | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.aeda.net.ae                      | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.aero                             | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.afilias-grs.info                 ||
-|whois.afilias.info                     ||
+|whois.afilias-grs.info                 | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.afilias.info                     | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.ai                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.arnes.si                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.audns.net.au                     | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
