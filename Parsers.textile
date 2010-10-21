@@ -19,7 +19,7 @@
 |whois.co.ca                            | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.co.ug                            | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.crsnic.net [2]                   | Y | Y | N | Y | Y | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.denic.de                         | Y | Y | N | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
+|whois.denic.de [3]                     | Y | Y | N | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.dk-hostmaster.dk                 | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.dns.be                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dns.lu                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
