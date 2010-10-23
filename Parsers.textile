@@ -87,7 +87,7 @@
 |whois.nic.name                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.net.sa                       | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |\_ saudinic.net.sa                     |\16. |
-|whois.nic.nu [2]                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.nu                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.or.kr                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.org.uy                       | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.priv.at                      | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | N |
