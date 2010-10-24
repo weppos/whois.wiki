@@ -48,7 +48,8 @@
 |whois.kenic.or.ke                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.meregistry.net                   | . | . | . | . | . | Y[1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.museum                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.net.ua                           | . | . | . | . | . | Y | Y | Y | N | Y | Y | . | . | . | . | Y |
+|whois.nic.mg                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.na-nic.com.na                    | . | . | . | . | . | Y | Y | Y | N | Y | Y | . | . | . | . | Y |
 |whois.netcom.cm                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic-se.se                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ac [3]                       | . | Y | N | . | . | Y | Y | Y | N | N | N | N | N | N | N | N |
