@@ -53,7 +53,7 @@
 |whois.na-nic.com.na                    | . | . | . | . | . | Y | Y | Y | N | Y | Y | . | . | . | . | Y |
 |whois.netcom.cm                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic-se.se                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.nic.ac [3]                       | . | Y | N | . | . | Y | Y | Y | N | N | N | N | N | N | N | N |
+|whois.nic.ac [3]                       | N | Y | N | . | . | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.af                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ag                           | . | . | . | . | . | Y[1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.as                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
@@ -78,7 +78,7 @@
 |whois.nic.ht                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.hu [3]                       ||
 |whois.nic.im                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
-|whois.nic.io                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
+|whois.nic.io [3]                       | N | Y | N | . | . | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.ir                           | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.nic.it                           ||
 |whois.nic.ki                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
