@@ -127,6 +127,7 @@
 |whois.samoanic.ws                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.srs.net.nz [2]                   | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.tonic.to [3]                     | N | N | N | N | N | Y | Y | Y | N | N | N | N | N | N | N | N |
+|whois.tznic.or.tz                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.usp.ac.fj                        | . | . | . | . | . | Y | Y | Y | N | N | Y | . | . | . | . | Y |
 |whois.za.net                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.za.org                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
