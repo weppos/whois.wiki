@@ -106,6 +106,7 @@
 |whois.nic.sn [3]                       | N | Y | N | N | N | Y | Y | Y | Y | N | N | Y | Y | Y | Y | N |
 |whois.nic.tel [2]                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.tl                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.tm [3]                       | N | Y | N | . | . | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.tr                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.nic.travel [2]                   | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.tv                           | Y | Y | Y | Y | Y | Y[1] | Y | Y | Y | Y | N | Y | . | . | . | Y |
