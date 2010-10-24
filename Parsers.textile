@@ -81,6 +81,7 @@
 |whois.nic.io                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.ir                           | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.nic.it                           ||
+|whois.nic.ki                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.kz                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.la                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.li                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
@@ -112,6 +113,7 @@
 |whois.nic.ve                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.norid.no                         | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | . |
 |whois.pandi.or.id                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.pnina.ps                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.publicinterestregistry.net [3]   | Y | Y | Y | Y | Y | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.register.bg                      | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.registro.br                      | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
