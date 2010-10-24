@@ -54,22 +54,22 @@
 |whois.nic.af                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ag                           | . | . | . | . | . | Y[1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.as                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
-|whois.nic.asia [2]                     | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.asia                         | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.am                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.at                           | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.nic.bo                           | . | Y | Y | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | N |
 |whois.nic.cc [2]                       | Y | Y | Y | Y | Y | Y[1] | Y | Y | Y | Y | Y | Y | . | . | . | N |
-|whois.nic.cd [2]                       | . | . | . | . | . | Y[1] | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.nic.cd                           | . | . | . | . | . | Y[1] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.nic.ch                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.nic.ck                           | . | . | . | . | . | Y | Y | Y | N | Y | Y | . | . | . | . | Y |
 |whois.nic.cl                           | . | . | . | . | . | Y | Y | Y | N | . | N | . | . | . | . | Y |
-|whois.nic.coop [2]                     | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.coop                         | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.cx                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.cz                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.dz                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.ec                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.nic.fr [2]                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.nic.gl [2]                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.fr                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.gl                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.gov                          | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.gs                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ht                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
@@ -84,6 +84,7 @@
 |whois.nic.lv                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.nic.ly                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.md                           | N | Y | N | N | N | Y | Y | Y | Y | N | Y | N | Y | N | N | Y |
+|whois.nic.mg                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.mu                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.mx                           | . | . | . | . | . | Y | Y | Y | Y | . | Y | . | . | . | . | Y |
 |whois.nic.name                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
