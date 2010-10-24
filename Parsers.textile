@@ -92,6 +92,7 @@
 |whois.nic.mx                           | . | . | . | . | . | Y | Y | Y | Y | . | Y | . | . | . | . | Y |
 |whois.nic.name                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.net.nf                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.net.ng                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.net.sa                       | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |\_ saudinic.net.sa                     |\16. |
 |whois.nic.nu                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
