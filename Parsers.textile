@@ -112,7 +112,7 @@
 |whois.nic.tv                           | Y | Y | Y | Y | Y | Y[1] | Y | Y | Y | Y | N | Y | . | . | . | Y |
 |whois.nic.uk [3]                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.us [2]                       | . | . | . | . | . | Y[1] | Y | Y | Y | Y | N | . | . | . | . | Y |
-|whois.nic.ve                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
+|whois.nic.ve                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.norid.no                         | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | . |
 |whois.pandi.or.id                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.pnina.ps                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
