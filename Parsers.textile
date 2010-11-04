@@ -133,5 +133,7 @@
 |whois.za.org                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 
 fn1. Not Standard.
+
 fn2. Tests Not Standard.
+
 fn3. Additional properties.
