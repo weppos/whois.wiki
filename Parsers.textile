@@ -117,6 +117,7 @@
 |whois.nic.us                           | . | . | . | . | . | Y[1] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.ve                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.norid.no                         | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | . |
+|whois.org.za [3]                       | N | N | N | N | N | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.pandi.or.id                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.pnina.ps                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.publicinterestregistry.net [3]   | Y | Y | Y | Y | Y | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
