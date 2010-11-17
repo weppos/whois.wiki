@@ -67,6 +67,7 @@
 |whois.nic.cc                           | Y | Y | Y | Y | Y | Y[1] | Y | Y | Y | Y | Y | Y | . | . | . | N |
 |whois.nic.cd                           | . | . | . | . | . | Y[1] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.nic.ch                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
+|whois.nic.ci                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.nic.ck                           | . | . | . | . | . | Y | Y | Y | N | Y | Y | . | . | . | . | Y |
 |whois.nic.cl                           | . | . | . | . | . | Y | Y | Y | N | . | N | . | . | . | . | Y |
 |whois.nic.coop                         | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
