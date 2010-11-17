@@ -126,6 +126,7 @@
 |whois.publicinterestregistry.net [3]   | Y | Y | Y | Y | Y | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.register.bg                      | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.registro.br                      | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
+|whois.registry.gi                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.registry.in                      | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.registrypro.pro                  | . | . | . | . | . | Y[1] | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.ripe.net                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
