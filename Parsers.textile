@@ -1,3 +1,4 @@
+
 |_.                                     |_\1.          |_\2. Domain             |_\2. Referral                      |_\3. Status                             |_\3. Dates                                  |_\1. Registrar  |_\3. Contacts                         |_\1. Nameserver  |
 |_.                                     |_. Disclaimer |_. domain |_. domain_id |_. referral_whois |_. referral_url |_. status |_. available? |_. supported? |_. created_on |_. updated_on |_. expires_on |_. registrar    |_. registrant |_. admin |_. technical |_. nameservers   |
 |jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y[1] | Y | Y | Y | Y | Y | Y | . | . | . | Y |
@@ -18,6 +19,7 @@
 |whois.cnnic.cn                         | . | . | . | . | . | Y[1] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |\_ whois.cnnic.net.cn                  |\16. |
 |whois.co.ca                            | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.co.pl [3]                        | N | Y | N | N | N | Y | Y | Y | N | Y | N | N | N | N | N | Y |
 |whois.co.ug                            | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.coza.net.za [3]                  | N | N | N | N | N | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.crsnic.net                       | Y | Y | N | Y | Y | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
@@ -25,6 +27,7 @@
 |whois.dk-hostmaster.dk                 | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.dns.be                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dns.lu                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
+|whois.dns.pl                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.dns.pt                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.domain-registry.nl               | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.domain.kg                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
