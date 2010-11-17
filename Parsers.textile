@@ -1,4 +1,3 @@
-
 |_.                                     |_\1.          |_\2. Domain             |_\2. Referral                      |_\3. Status                             |_\3. Dates                                  |_\1. Registrar  |_\3. Contacts                         |_\1. Nameserver  |
 |_.                                     |_. Disclaimer |_. domain |_. domain_id |_. referral_whois |_. referral_url |_. status |_. available? |_. supported? |_. created_on |_. updated_on |_. expires_on |_. registrar    |_. registrant |_. admin |_. technical |_. nameservers   |
 |jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y[1] | Y | Y | Y | Y | Y | Y | . | . | . | Y |
@@ -109,6 +108,7 @@
 |whois.nic.nu                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.or.kr                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.org.uy                       | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
+|whois.nic.pr                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | N |
 |whois.nic.priv.at                      | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | N |
 |whois.nic.sh [3]                       | N | Y | N | . | . | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.sl                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | N |
