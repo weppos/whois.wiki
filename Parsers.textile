@@ -89,7 +89,7 @@
 |whois.nic.ir                           | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.nic.it                           ||
 |whois.nic.ki                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.nic.kz                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
+|whois.nic.kz                           | . | . | . | . | . | Y[1] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.la                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.li                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.nic.lv                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
