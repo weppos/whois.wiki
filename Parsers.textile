@@ -16,7 +16,7 @@
 |whois.cctld.uz                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.centralnic.net                   | . | . | . | N | N | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.cira.ca                          | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.cnnic.cn                         | . | . | . | . | . | Y[1] | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.cnnic.cn                         | N | Y | Y | N | N | Y[1] | Y | Y | Y | N | Y | Y | Y | Y | N | Y |
 |\_ whois.cnnic.net.cn                  |\16. |
 |whois.co.ca                            | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.co.pl [3]                        | N | Y | N | N | N | Y | Y | Y | N | Y | N | N | N | N | N | Y |
