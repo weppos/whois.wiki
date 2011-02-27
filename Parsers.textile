@@ -87,7 +87,7 @@
 |whois.nic.im                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.nic.io [3]                       | N | Y | N | . | . | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.ir                           | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
-|whois.nic.it                           ||
+|whois.nic.it                           | Y | Y | N | N | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.ki                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.kr                               | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |\_ whois.nic.or.kr                     |\16. |
