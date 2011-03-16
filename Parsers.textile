@@ -45,7 +45,7 @@
 |whois.hkirc.hk                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |\_ whois.hkdnr.net.hk                  |\16. |
 |whois.iam.net.ma                       | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | . |
-|whois.iana.org                         ||
+|whois.iana.org                         |\16. ? |
 |whois.in.ua                            | . | . | . | . | . | Y | Y | Y | N | Y | Y | . | . | . | . | Y |
 |whois.isnic.is                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.isoc.org.il                      | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
@@ -83,7 +83,7 @@
 |whois.nic.gov                          | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.gs                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ht                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.nic.hu [3]                       ||
+|whois.nic.hu [3]                       |\16. ? |
 |whois.nic.im                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.nic.io [3]                       | N | Y | N | . | . | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.ir                           | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
@@ -106,7 +106,7 @@
 |whois.nic.net.ng                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.net.sa                       | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |\_ saudinic.net.sa                     |\16. |
-|whois.nic.net.sb                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.net.sb                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.nu                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.org.uy                       | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.pr                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | N |
