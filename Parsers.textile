@@ -40,7 +40,7 @@
 |whois.eu.org                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.eu                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.ficora.fi                        | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
-|whois.gg                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
+|whois.gg                               | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.gov.za                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | N |
 |whois.hkirc.hk                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |\_ whois.hkdnr.net.hk                  |\16. |
