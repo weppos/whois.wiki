@@ -101,7 +101,7 @@
 |whois.nic.ms                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.mu                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.mx                           | . | . | . | . | . | Y | Y | Y | Y | . | Y | . | . | . | . | Y |
-|whois.nic.name                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
+|whois.nic.name                         | . | . | . | . | . | Y[1] | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.net.nf                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.net.ng                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.net.sa                       | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
@@ -119,7 +119,7 @@
 |whois.nic.tl                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.tm [2]                       | N | Y | N | . | . | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.tr                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
-|whois.nic.travel                       | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
+|whois.nic.travel                       | . | . | . | . | . | Y[1] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.tv                           | Y | Y | Y | Y | Y | Y[1] | Y | Y | Y | Y | N | Y | . | . | . | Y |
 |whois.nic.uk [2]                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.us                           | . | . | . | . | . | Y[1] | Y | Y | Y | Y | N | . | . | . | . | Y |
@@ -152,7 +152,7 @@
 |whois.za.net                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.za.org                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 
-fn1. Not Standard.
+fn1. Returning Array<String>
 
 fn2. Additional properties.
 
