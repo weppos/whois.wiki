@@ -5,7 +5,7 @@
 |whois.adamsnames.tc                    | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.aeda.net.ae                      | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.aero                             | Y | Y | Y | N | N | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.afilias-grs.info                 | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.afilias-grs.info                 | Y | Y | Y | N | N | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.afilias.info                     | Y | Y | Y | N | N | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.ai                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.arnes.si                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
@@ -35,7 +35,7 @@
 |whois.domainregistry.my                | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.domreg.lt                        | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dot.tk                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
-|whois.dotmobiregistry.net              | . | . | . | . | . | Y[1] | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.dotmobiregistry.net              | Y | Y | Y | N | N | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.educause.edu                     | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.eu.org                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.eu                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
@@ -53,7 +53,7 @@
 |whois.je                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.jprs.jp                          | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.kenic.or.ke                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.meregistry.net                   | . | . | . | . | . | Y[1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.meregistry.net                   | Y | Y | Y | N | N | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.museum                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.mg                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.na-nic.com.na                    | . | . | . | . | . | Y | Y | Y | N | Y | Y | . | . | . | . | Y |
@@ -61,9 +61,9 @@
 |whois.nic-se.se                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ac [2]                       | N | Y | N | . | . | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.af                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.nic.ag                           | . | . | . | . | . | Y[1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.ag                           | Y | Y | Y | N | N | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.as                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
-|whois.nic.asia                         | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.asia                         | Y | Y | Y | N | N | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.am                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.at                           | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.nic.bo                           | . | Y | Y | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | N |
@@ -129,12 +129,12 @@
 |whois.org.za [2]                       | N | N | N | N | N | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.pandi.or.id                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.pnina.ps                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
-|whois.publicinterestregistry.net [2]   | Y | Y | Y | Y | Y | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.publicinterestregistry.net [2]   | Y | Y | Y | N | N | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.register.bg                      | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.registro.br                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.registry.gy                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.registry.hm                      | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
-|whois.registry.in                      | . | . | . | . | . | Y | Y | Y | N | N | N | Y | . | . | . | Y |
+|whois.registry.in                      | Y | Y | Y | N | N | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.registrypro.pro                  | . | . | . | . | . | Y[1] | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.ripe.net                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.ripn.net                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | Y | N | Y | N | Y |
