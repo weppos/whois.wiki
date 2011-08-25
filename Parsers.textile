@@ -56,6 +56,7 @@
 |whois.kenic.or.ke                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.kr                               | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |\_ whois.nic.or.kr                     |\16. |
+|whois.markmonitor.com                  | . | . | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.meregistry.net                   | Y | Y | Y | N | N | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.museum                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.mg                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
