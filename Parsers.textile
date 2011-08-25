@@ -54,6 +54,8 @@
 |whois.je                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.jprs.jp                          | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.kenic.or.ke                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.kr                               | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|\_ whois.nic.or.kr                     |\16. |
 |whois.meregistry.net                   | Y | Y | Y | N | N | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.museum                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.mg                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
@@ -90,8 +92,6 @@
 |whois.nic.ir                           | . | . | . | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.nic.it                           | Y | Y | N | N | N | Y[3] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.ki                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.kr                               | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|\_ whois.nic.or.kr                     |\16. |
 |whois.nic.kz                           | . | . | . | . | . | Y[1] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.la                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.li                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
