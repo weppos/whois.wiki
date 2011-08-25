@@ -138,15 +138,16 @@
 |whois.registry.qa                      | N | Y | N | N | N | Y[1] | Y | Y | N | N | N | Y | Y | N | Y | Y |
 |whois.registrypro.pro                  | . | . | . | . | . | Y[1] | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.ripe.net                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
-|whois.ripn.net                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | Y | N | Y | N | Y |
 |whois.rotld.ro                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.samoanic.ws                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.sgnic.sg                         | . | . | . | . | . | Y[1] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.sk-nic.sk                        | . | . | . | . | . | Y | Y | Y | N | Y | Y | . | . | . | . | Y |
 |whois.srs.net.nz                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.tcinet.ru                        | . | . | . | . | . | Y | Y | Y | Y | N | Y | Y | N | Y | N | Y |
+|\_ whois.ripn.net                      |\16. |
 |whois.thnic.co.th                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.tld.ee                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | N | Y |
-|\_ whois.eenet.ee                      | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
+|\_ whois.eenet.ee                      |\16. |
 |whois.tonic.to [2]                     | N | N | N | N | N | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.tznic.or.tz                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.usp.ac.fj                        | . | . | . | . | . | Y | Y | Y | N | N | Y | . | . | . | . | Y |
