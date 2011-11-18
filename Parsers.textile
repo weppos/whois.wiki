@@ -28,7 +28,7 @@
 |whois.dns.be                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dns.lu                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dns.pl                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
-|whois.dns.pt                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
+|whois.dns.pt                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.domain-registry.nl               | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.domain.kg                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.domainregistry.ie                | . | . | . | . | . | Y | Y | Y | N | N | Y | . | . | . | . | Y |
