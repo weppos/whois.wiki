@@ -1,9 +1,5 @@
 h1. Whois
 
-h3. Table of Contents
-
-h3. More
-
 * "Homepage":http://www.ruby-whois.org
 * "Manual":http://www.ruby-whois.org/manual/
 * "API Documentation":http://www.ruby-whois.org/api/ (RDoc)
