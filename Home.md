@@ -1,4 +1,4 @@
-## Whois
+# Ruby Whois
 
 * [Homepage](http://www.ruby-whois.org)
 * [Manual](http://www.ruby-whois.org/manual/)
