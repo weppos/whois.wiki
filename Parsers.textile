@@ -36,7 +36,7 @@
 |whois.domreg.lt                        | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dot.tk                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.dotmobiregistry.net              | Y | Y | Y | N | N | Y[1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.educause.edu                     | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.educause.edu                     | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | Y | . | . | Y |
 |whois.eu.org                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.eu                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.ficora.fi                        | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
