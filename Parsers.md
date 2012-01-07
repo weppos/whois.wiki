@@ -1,4 +1,3 @@
-
 |  | disclaimer | domain | domain_id | referral_whois | referral_url | status | available? | supported? | created_on | updated_on | expires_on | registrar | registrant | admin | technical | nameservers |
 |---------------------------------------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | . | . | . | Y |
@@ -159,7 +158,5 @@
 
 
 [^1]: Returning Array<String>
-
 [^2]: Additional properties
-
-[^3]: Standardized (#5)
+[^3]: Returning standardized value (#5)
