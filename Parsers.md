@@ -10,14 +10,14 @@
 |whois.ai                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.arnes.si                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.audns.net.au                     | . | . | . | . | . | Y[^1] | Y | Y | N | Y | N | . | . | . | . | Y |
-|\_ whois.ausregistry.net.au            |                                                               |
+|└─ whois.ausregistry.net.au            |                                                               |
 |whois.biz                              | . | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.cat                              | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.cctld.uz                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.centralnic.net                   | . | . | . | N | N | Y[^1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.cira.ca                          | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.cnnic.cn                         | N | Y | Y | N | N | Y[^1] | Y | Y | Y | N | Y | Y | Y | Y | N | Y |
-|\_ whois.cnnic.net.cn                  |                                                               |
+|└─ whois.cnnic.net.cn                  |                                                               |
 |whois.co.ca                            | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.co.pl [^2]                       | N | Y | N | N | N | Y | Y | Y | N | Y | N | N | N | N | N | Y |
 |whois.co.ug                            | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
@@ -44,7 +44,7 @@
 |whois.godaddy.com                      | . | . | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.gov.za                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | N |
 |whois.hkirc.hk                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
-|\_ whois.hkdnr.net.hk                  |                                                               |
+|└─ whois.hkdnr.net.hk                  |                                                               |
 |whois.iam.net.ma                       | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | . |
 |whois.iana.org                         | ?                                                             |
 |whois.in.ua                            | . | . | . | . | . | Y | Y | Y | N | Y | Y | . | . | . | . | Y |
@@ -55,7 +55,7 @@
 |whois.jprs.jp                          | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.kenic.or.ke                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.kr                               | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|\_ whois.nic.or.kr                     |                                                               |
+|└─ whois.nic.or.kr                     |                                                               |
 |whois.markmonitor.com                  | . | . | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.meregistry.net                   | Y | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.museum                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
@@ -107,7 +107,7 @@
 |whois.nic.net.nf                       | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.net.ng                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.net.sa                       | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
-|\_ saudinic.net.sa                     |                                                               |
+|└─ saudinic.net.sa                     |                                                               |
 |whois.nic.net.sb                       | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.nu                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.org.uy                       | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
@@ -146,10 +146,10 @@
 |whois.sk-nic.sk                        | . | . | . | . | . | Y | Y | Y | N | Y | Y | . | . | . | . | Y |
 |whois.srs.net.nz                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.tcinet.ru                        | . | . | . | . | . | Y | Y | Y | Y | N | Y | Y | N | Y | N | Y |
-|\_ whois.ripn.net                      |                                                               |
+|└─ whois.ripn.net                      |                                                               |
 |whois.thnic.co.th                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.tld.ee                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | N | Y |
-|\_ whois.eenet.ee                      |                                                               |
+|└─ whois.eenet.ee                      |                                                               |
 |whois.tonic.to [^2]                    | N | N | N | N | N | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.tznic.or.tz                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.usp.ac.fj                        | . | . | . | . | . | Y | Y | Y | N | N | Y | . | . | . | . | Y |
