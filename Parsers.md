@@ -1,4 +1,4 @@
-|  | disclaimer | domain | domain_id | referral_whois | referral_url | status | available? | supported? | created_on | updated_on | expires_on | registrar | registrant | admin | technical | nameservers |
+| parser | disclaimer | domain | domain_id | referral_whois | referral_url | status | available? | supported? | created_on | updated_on | expires_on | registrar | registrant | admin | technical | nameservers |
 |---------------------------------------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |kero.yachay.pe                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
@@ -14,7 +14,8 @@
 |whois.biz                              | . | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.cat                              | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.cctld.uz                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
-|whois.centralnic.net                   | . | . | . | N | N | Y[^1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.centralnic.com                   | Y | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|└─ whois.centralnic.net                |                                                               |
 |whois.cira.ca                          | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.cnnic.cn                         | N | Y | Y | N | N | Y[^1] | Y | Y | Y | N | Y | Y | Y | Y | N | Y |
 |└─ whois.cnnic.net.cn                  |                                                               |
@@ -94,7 +95,7 @@
 |whois.nic.it                           | Y | Y | N | N | N | Y[^3] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.ki                           | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.kz                           | . | . | . | . | . | Y[^1] | Y | Y | Y | Y | N | . | . | . | . | Y |
-|whois.nic.la                           | . | . | . | N | N | Y[^1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.la                           | Y | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.li                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.nic.lv                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.nic.ly                           | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
