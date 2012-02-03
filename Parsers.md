@@ -145,6 +145,7 @@
 |whois.samoanic.ws                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.sgnic.sg                         | . | . | . | . | . | Y[^1] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.sk-nic.sk                        | . | . | . | . | . | Y | Y | Y | N | Y | Y | . | . | . | . | Y |
+|whois.smallregistry.net                | Y | Y | N | . | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.srs.net.nz                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.tcinet.ru                        | . | . | . | . | . | Y | Y | Y | Y | N | Y | Y | N | Y | N | Y |
 |└─ whois.ripn.net                      |                                                               |
