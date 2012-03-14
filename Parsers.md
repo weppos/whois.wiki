@@ -143,6 +143,7 @@
 |whois.registry.qa                      | N | Y | N | N | N | Y[^1] | Y | Y | N | N | N | Y | Y | N | Y | Y |
 |whois.registrypro.pro                  | . | . | . | . | . | Y[^1] | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.ripe.net                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
+|whois.rnids.rs                      	| N | Y | N | N | N | Y[^3] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.rotld.ro                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.samoanic.ws                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.sgnic.sg                         | . | . | . | . | . | Y[^1] | Y | Y | Y | N | Y | . | . | . | . | Y |
