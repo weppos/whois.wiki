@@ -41,7 +41,8 @@
 |whois.educause.edu                     | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | Y | . | . | Y |
 |whois.eu.org                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.eu                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
-|whois.ficora.fi                        | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.fi                        		| . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
+|└─ whois.ficora.fi                     |                                                               |
 |whois.gg                               | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.godaddy.com                      | . | . | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.gov.za                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | N |
