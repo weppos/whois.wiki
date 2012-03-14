@@ -155,6 +155,8 @@
 |└─ whois.eenet.ee                      |                                                               |
 |whois.tonic.to [^2]                    | N | N | N | N | N | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.tznic.or.tz                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.ua                        		| . | . | . | . | . | Y[^3] | Y | Y | N | Y | Y | . | . | . | . | Y |
+|└─ whois.net.ua                      	|                                                               |
 |whois.usp.ac.fj                        | . | . | . | . | . | Y | Y | Y | N | N | Y | . | . | . | . | Y |
 |whois.za.net                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.za.org                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
