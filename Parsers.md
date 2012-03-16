@@ -41,7 +41,7 @@
 |whois.educause.edu                     | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | Y | . | . | Y |
 |whois.eu.org                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.eu                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
-|whois.fi                        		| . | . | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.fi                               | . | . | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |└─ whois.ficora.fi                     |                                                               |
 |whois.gg                               | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.godaddy.com                      | . | . | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
@@ -107,6 +107,7 @@
 |whois.nic.mu                           | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.mx                           | . | . | . | . | . | Y | Y | Y | Y | . | Y | . | . | . | . | Y |
 |whois.nic.name                         | . | . | . | . | . | Y[^1] | Y | Y | N | N | N | . | . | . | . | N |
+|whois.nic.nc                           | N | Y | N | N | N | Y[^1] | Y | Y | Y | Y | Y | N | Y | N | N | Y |
 |whois.nic.net.nf                       | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.net.ng                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.net.sa                       | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
@@ -143,7 +144,7 @@
 |whois.registry.qa                      | N | Y | N | N | N | Y[^1] | Y | Y | N | N | N | Y | Y | N | Y | Y |
 |whois.registrypro.pro                  | . | . | . | . | . | Y[^1] | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.ripe.net                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
-|whois.rnids.rs                      	| N | Y | N | N | N | Y[^3] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.rnids.rs                         | N | Y | N | N | N | Y[^3] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.rotld.ro                         | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.samoanic.ws                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.sgnic.sg                         | . | . | . | . | . | Y[^1] | Y | Y | Y | N | Y | . | . | . | . | Y |
@@ -157,8 +158,8 @@
 |└─ whois.eenet.ee                      |                                                               |
 |whois.tonic.to [^2]                    | N | N | N | N | N | Y | Y | Y | N | N | N | N | N | N | N | N |
 |whois.tznic.or.tz                      | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.ua                        		| . | . | . | . | . | Y[^3] | Y | Y | N | Y | Y | . | . | . | . | Y |
-|└─ whois.net.ua                      	|                                                               |
+|whois.ua                               | . | . | . | . | . | Y[^3] | Y | Y | N | Y | Y | . | . | . | . | Y |
+|└─ whois.net.ua                        |                                                               |
 |whois.usp.ac.fj                        | . | . | . | . | . | Y | Y | Y | N | N | Y | . | . | . | . | Y |
 |whois.za.net                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.za.org                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
