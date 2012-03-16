@@ -107,7 +107,7 @@
 |whois.nic.mu                           | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.mx                           | . | . | . | . | . | Y | Y | Y | Y | . | Y | . | . | . | . | Y |
 |whois.nic.name                         | . | . | . | . | . | Y[^1] | Y | Y | N | N | N | . | . | . | . | N |
-|whois.nic.nc                           | N | Y | N | N | N | Y[^1] | Y | Y | Y | Y | Y | N | Y | N | N | Y |
+|whois.nic.nc                           | N | Y | N | N | N | Y[^3] | Y | Y | Y | Y | Y | N | Y | N | N | Y |
 |whois.nic.net.nf                       | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.net.ng                       | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.net.sa                       | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
