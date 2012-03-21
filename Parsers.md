@@ -13,6 +13,7 @@
 |└─ whois.ausregistry.net.au            |                                                               |
 |whois.biz                              | . | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.cat                              | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.cctld.by                         | N | Y | N | N | N | Y[^3] | Y | Y | Y | Y | Y | Y | N | N | N | Y |
 |whois.cctld.uz                         | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.centralnic.com                   | Y | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |└─ whois.centralnic.net                |                                                               |
