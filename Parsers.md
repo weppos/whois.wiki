@@ -1,3 +1,4 @@
+
 | parser | disclaimer | domain | domain_id | referral_whois | referral_url | status | available? | supported? | created_on | updated_on | expires_on | registrar | registrant | admin | technical | nameservers |
 |---------------------------------------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | . | . | . | Y |
@@ -33,7 +34,7 @@
 |whois.dns.pt                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.domain-registry.nl               | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.domain.kg                        | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.domainregistry.ie                | . | . | . | . | . | Y | Y | Y | N | N | Y | . | . | . | . | Y |
+|whois.domainregistry.ie                | Y | Y | N | N | N | Y^3] | Y | Y | N | N | Y | N | Y | Y | Y | Y |
 |whois.domainregistry.my                | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.domreg.lt                        | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dot.tk                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
