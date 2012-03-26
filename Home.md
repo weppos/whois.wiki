@@ -1,7 +1,5 @@
 # Ruby Whois
 
-- [Homepage](http://www.ruby-whois.org)
-- [Manual](http://www.ruby-whois.org/manual/)
-- [API Documentation](http://www.ruby-whois.org/api/)
-- [Discussion Group](http://groups.google.com/group/ruby-whois)
+Visit the [Ruby Whois site](http://www.ruby-whois.org) for the [manual](http://www.ruby-whois.org/manual/) or the [API documentation](http://www.ruby-whois.org/api/).
 
+Use the [Discussion Group](http://groups.google.com/group/ruby-whois) for questions or feedback.
