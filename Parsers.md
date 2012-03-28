@@ -1,3 +1,4 @@
+
 | parser | disclaimer | domain | domain_id | referral_whois | referral_url | status | available? | supported? | created_on | updated_on | expires_on | registrar | registrant | admin | technical | nameservers |
 |---------------------------------------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | . | . | . | Y |
@@ -40,6 +41,8 @@
 |whois.dotmobiregistry.net              | Y | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.dreamhost.com                    | . | . | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.educause.edu                     | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | Y | . | . | Y |
+|whois.eenet.ee                         | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
+|whois.enom.com                         | . | . | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.eu.org                           | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | N |
 |whois.eu                               | . | . | . | . | . | Y | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.fi                               | . | . | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
