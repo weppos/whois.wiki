@@ -29,6 +29,7 @@
 |whois.denic.de [^2]                    | Y | Y | N | . | . | Y | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.dk-hostmaster.dk                 | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.dns.be                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
+|whois.dns.hr                           | N | Y | N | N | N | Y[^3] | Y | Y | N | N | Y | N | Y | N | N | N |
 |whois.dns.lu                           | . | . | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dns.pl                           | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.dns.pt                           | . | . | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
