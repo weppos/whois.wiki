@@ -41,7 +41,7 @@
 |whois.dot.tk                           | . | . | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.dotmobiregistry.net              | Y | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.dreamhost.com                    | . | . | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.educause.edu                     | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | Y | . | . | Y |
+|whois.educause.edu                     | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | Y | . | . | Y |
 |whois.eenet.ee                         | . | . | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.enom.com                         | . | . | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.eu.org                           | . | . | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | N |
