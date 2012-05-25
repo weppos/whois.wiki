@@ -23,7 +23,7 @@
 |└─ whois.cnnic.net.cn                  |                                                               |
 |whois.co.ca                            | . | . | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.co.pl [^2]                       | N | Y | N | N | N | Y[^3] | Y | Y | N | Y | N | N | N | N | N | Y |
-|whois.co.ug                            | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.co.ug                            | . | . | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.coza.net.za [^2]                 | N | N | N | N | N | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
 |whois.crsnic.net                       | Y | Y | N | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.denic.de [^2]                    | Y | Y | N | . | . | Y[^3] | Y | Y | N | Y | N | . | . | . | . | Y |
