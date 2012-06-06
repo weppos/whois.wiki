@@ -1,4 +1,3 @@
-
 | parser | disclaimer | domain | domain_id | referral_whois | referral_url | status | available? | supported? | created_on | updated_on | expires_on | registrar | registrant | admin | technical | nameservers |
 |---------------------------------------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |jobswhois.verisign-grs.com             | Y | Y | N | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | . | . | . | Y |
@@ -71,6 +70,7 @@
 |whois.nic.mg                           | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.na-nic.com.na                    | . | Y | N | . | . | Y | Y | Y | N | Y | Y | Y | . | . | . | Y |
 |whois.netcom.cm                        | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.networksolutions.com             | . | . | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.nic-se.se                        | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ac [^2]                      | N | Y | N | . | . | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.af                           | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
