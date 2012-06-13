@@ -158,6 +158,7 @@
 |whois.sk-nic.sk                        | . | . | . | . | . | Y[^3] | Y | Y | N | Y | Y | . | . | . | . | Y |
 |whois.smallregistry.net                | Y | Y | N | . | . | Y[^3] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.srs.net.nz                       | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.sx                               | N | Y | N | N | N | Y | Y | Y | Y | Y | Y | Y | Y | N | N | Y |
 |whois.tcinet.ru                        | . | . | . | . | . | Y[^3] | Y | Y | Y | N | Y | Y | N | Y | N | Y |
 |└─ whois.ripn.net                      |                                                               |
 |whois.thnic.co.th                      | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
