@@ -149,7 +149,7 @@
 |whois.registry.in                      | Y | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.registry.om                      | N | Y | N | N | N | Y[^1] | Y | Y | N | N | N | Y | Y | N | Y | Y |
 |whois.registry.qa                      | N | Y | N | N | N | Y[^1] | Y | Y | N | N | N | Y | Y | N | Y | Y |
-|whois.registrypro.pro                  | . | . | . | . | . | Y[^1] | Y | Y | N | N | N | . | . | . | . | Y |
+|whois.registrypro.pro                  | Y | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.ripe.net                         | . | . | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.rnids.rs                         | N | Y | N | N | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.rotld.ro                         | . | . | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | Y |
