@@ -141,7 +141,8 @@
 |whois.org.za [^2]                      | N | N | N | N | N | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
 |whois.pandi.or.id                      | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.pnina.ps                         | . | . | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
-|whois.publicinterestregistry.net [^2]  | Y | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.pir.org [^2]                     | Y | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|└─ whois.publicinterestregistry.net    |                                                               |
 |whois.register.bg                      | . | . | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.registro.br                      | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.registry.gy                      | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
