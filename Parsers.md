@@ -144,6 +144,7 @@
 |whois.pir.org [^2]                     | Y | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |└─ whois.publicinterestregistry.net    |                                                               |
 |whois.register.bg                      | . | . | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.register.com                     | . | . | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.registro.br                      | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.registry.gy                      | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.registry.hm                      | . | . | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
@@ -166,6 +167,7 @@
 |whois.tld.ee                           | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | Y | Y | Y | N | Y |
 |└─ whois.eenet.ee                      |                                                               |
 |whois.tonic.to [^2]                    | N | N | N | N | N | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
+|whois.tucows.com                       | . | . | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.tznic.or.tz                      | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.ua                               | . | Y | N | N | N | Y | Y | Y | N | Y | Y | N | N | Y | Y | Y |
 |└─ whois.net.ua                        |                                                               |
