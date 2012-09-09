@@ -175,6 +175,7 @@
 |whois.usp.ac.fj                        | . | . | . | . | . | Y[^3] | Y | Y | N | N | Y | . | . | . | . | Y |
 |whois.za.net                           | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.za.org                           | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
+|whois1.nic.bi                          | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 
 
 [^1]: Returning Array<String>
