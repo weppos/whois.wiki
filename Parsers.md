@@ -19,6 +19,7 @@
 |whois.centralnic.com                   | Y | Y | Y | N | N | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |└─ whois.centralnic.net                |                                                               |
 |whois.cira.ca                          | Y | Y | N | N | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.cmc.iq                           | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.cnnic.cn                         | N | Y | Y | N | N | Y[^1] | Y | Y | Y | N | Y | Y | Y | Y | N | Y |
 |└─ whois.cnnic.net.cn                  |                                                               |
 |whois.co.ca                            | . | . | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
@@ -69,7 +70,7 @@
 |whois.museum                           | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.mg                           | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.na-nic.com.na                    | . | Y | N | . | . | Y | Y | Y | N | Y | Y | Y | . | . | . | Y |
-|whois.netcom.cm                        | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.netcom.cm                        | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.networksolutions.com             | . | . | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.nic-se.se                        | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ac [^2]                      | N | Y | N | . | . | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
