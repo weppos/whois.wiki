@@ -90,6 +90,7 @@
 |whois.nic.coop                         | . | . | . | . | . | Y[^1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.cx                           | . | Y | N | . | . | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.cz                           | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.dm                           | Y | Y | N | N | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.dz                           | . | . | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.ec                           | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.fr                           | . | . | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | Y | Y | Y | Y |
