@@ -44,7 +44,7 @@
 |whois.enom.com                         | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.eu.org                           | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | N |
 |whois.eu                               | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | Y |
-|whois.fi                               | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.fi                               | . | . | . | Y[^1] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.gg                               | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.godaddy.com                      | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.gov.za                           | . | . | . | Y[^3] | Y | Y | Y | N | N | . | . | . | . | N |
@@ -120,7 +120,7 @@
 |whois.nic.org.uy                       | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.pr                           | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | N |
 |whois.nic.priv.at                      | . | . | . | Y[^3] | Y | Y | N | Y | N | . | . | . | . | N |
-|whois.nic.pw                           | . | . | . | Y | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.nic.pw                           | . | . | . | Y[^1] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.nic.sh [^2]                      | N | Y | N | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.sl                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | N |
 |whois.nic.st                           | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | N |
