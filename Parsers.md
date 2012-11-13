@@ -120,7 +120,7 @@
 |whois.nic.org.uy                       | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.pr                           | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | N |
 |whois.nic.priv.at                      | . | . | . | Y[^3] | Y | Y | N | Y | N | . | . | . | . | N |
-|whois.nic.pw                           | . | . | . | Y[^1] | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.nic.pw                           | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.sh [^2]                      | N | Y | N | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.sl                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | N |
 |whois.nic.st                           | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | N |
