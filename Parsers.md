@@ -29,7 +29,7 @@
 |whois.dns.be                           | . | . | . | Y[^3] | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dns.hr                           | N | Y | N | Y | Y | Y | N | N | Y | N | Y | N | N | N |
 |whois.dns.lu                           | . | . | . | Y[^3] | Y | Y | Y | N | N | . | . | . | . | Y |
-|whois.dns.pl                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.dns.pl                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | N | N | Y | Y |
 |whois.dns.pt                           | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.domain-registry.nl               | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.domain.kg                        | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
