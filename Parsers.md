@@ -34,7 +34,7 @@
 |whois.dns.pt                           | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.domain-registry.nl               | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.domain.kg                        | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.domainregistry.ie                | Y | Y | N | Y | Y | Y | N | N | Y | N | Y | Y | Y | Y |
+|whois.domainregistry.ie                | Y | Y | N | Y | Y | Y | Y | N | Y | N | Y | Y | Y | Y |
 |whois.domainregistry.my                | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.domreg.lt                        | . | . | . | Y[^3] | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dot.tk                           | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
