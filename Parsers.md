@@ -126,14 +126,14 @@
 |whois.nic.sl                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | N |
 |whois.nic.st                           | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | N |
 |whois.nic.sn [^2]                      | N | Y | N | Y[^3] | Y | Y | Y | N | N | Y | Y | Y | Y | N |
-|whois.nic.tel                          | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.tel                          | . | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.tl                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.tm [^2]                      | N | Y | N | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.tr                           | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
-|whois.nic.travel                       | . | . | . | Y[^1] | Y | Y | Y | Y | N | . | . | . | . | Y |
+|whois.nic.travel                       | . | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.tv                           | Y | Y | Y | Y[^1] | Y | Y | Y | Y | N | Y | . | . | . | Y |
 |whois.nic.uk [^2]                      | . | . | . | Y[^3] | Y | Y | Y | Y | Y | Y | Y | . | . | Y |
-|whois.nic.us                           | . | . | . | Y[^1] | Y | Y | Y | Y | N | . | . | . | . | Y |
+|whois.nic.us                           | . | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.ve                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.xxx                          | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.norid.no                         | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | . |
