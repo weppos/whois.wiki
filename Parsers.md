@@ -163,6 +163,7 @@
 |whois.tcinet.ru                        | . | Y | N | Y[^3] | Y | Y | Y | N | Y | Y | N | Y | N | Y |
 |whois.thnic.co.th                      | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.tld.ee                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | Y | Y | Y | N | Y |
+|whois.tld.sy                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.tonic.to [^2]                    | N | N | N | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
 |whois.tucows.com                       | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.tznic.or.tz                      | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
