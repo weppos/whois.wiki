@@ -39,6 +39,7 @@
 |whois.domreg.lt                        | . | . | . | Y[^3] | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.dot.tk                           | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.dotmobiregistry.net              | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.dotpostregistry.net              | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.dreamhost.com                    | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.educause.edu                     | Y | Y | N | Y | Y | Y | Y | Y | Y | N | Y | Y | Y | Y |
 |whois.eenet.ee                         | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
