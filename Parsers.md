@@ -13,6 +13,7 @@
 |whois.ax                               | . | . | . | Y | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.audns.net.au                     | . | . | . | Y[^1] | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.biz                              | . | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.bn                               | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.cat                              | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.cctld.by                         | N | Y | N | Y | Y | Y | Y | Y | Y | Y | N | N | N | Y |
 |whois.cctld.uz                         | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
