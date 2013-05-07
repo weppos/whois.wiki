@@ -96,6 +96,7 @@
 |whois.nic.fr                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | Y | Y | Y | Y |
 |whois.nic.gl                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.gov                          | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | N |
+|whois.nic.gd                           | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.gs                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.ht                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.hu [^2]                      | ?                                                     |
