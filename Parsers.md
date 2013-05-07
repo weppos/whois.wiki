@@ -64,6 +64,7 @@
 |whois.kr                               | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.markmonitor.com                  | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.meregistry.net                   | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.meridiantld.net                  | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.monic.mo                         | N | Y | N | Y] | Y | Y | N | N | N | Y | N | N | N | Y |
 |whois.museum                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.mg                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
