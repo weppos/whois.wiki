@@ -19,7 +19,7 @@
 |whois.cctld.uz                         | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.centralnic.com                   | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.cira.ca                          | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.cmc.iq                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.cmc.iq                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.cnnic.cn                         | N | Y | Y | Y[^1] | Y | Y | Y | N | Y | Y | Y | Y | N | Y |
 |whois.co.ca                            | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.co.pl [^2]                       | N | Y | N | Y[^3] | Y | Y | N | Y | N | N | N | N | N | Y |
@@ -64,16 +64,16 @@
 |whois.kr                               | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.markmonitor.com                  | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.meregistry.net                   | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.meridiantld.net                  | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.meridiantld.net                  | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.monic.mo                         | N | Y | N | Y] | Y | Y | N | N | N | Y | N | N | N | Y |
 |whois.museum                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.mg                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.na-nic.com.na                    | . | Y | N | Y | Y | Y | N | Y | Y | Y | . | . | . | Y |
+|whois.na-nic.com.na                    | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.netcom.cm                        | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.networksolutions.com             | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.nic-se.se                        | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ac                           | N | Y | N | Y | Y | Y | N | N | Y | N | Y | N | N | Y |
-|whois.nic.af                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.af                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.ag                           | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.as                           | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | Y |
 |whois.nic.asia                         | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
@@ -88,7 +88,7 @@
 |whois.nic.cl                           | . | . | . | Y[^3] | Y | Y | N | . | N | . | . | . | . | Y |
 |whois.nic.co                           | . | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.coop                         | . | . | . | Y[^1] | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.nic.cx                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.cx                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.cz                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.dm                           | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.dz                           | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | N |
@@ -97,14 +97,14 @@
 |whois.nic.gl                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.gov                          | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.gd                           | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.nic.gs                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
-|whois.nic.ht                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.gs                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.ht                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.hu [^2]                      | ?                                                     |
 |whois.nic.im                           | . | . | . | Y[^3] | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.nic.io                           | N | Y | N | Y | Y | Y | N | N | Y | N | Y | N | N | Y |
 |whois.nic.ir                           | . | . | . | Y[^3] | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.nic.it                           | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.nic.ki                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.ki                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.kz                           | . | . | . | Y[^1] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.la                           | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.li                           | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | Y |
@@ -112,15 +112,15 @@
 |whois.nic.ly                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.md                           | N | Y | N | Y[^3] | Y | Y | Y | N | Y | N | Y | N | N | Y |
 |whois.nic.mg                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.nic.ms                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
-|whois.nic.mu                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.ms                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.mu                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.mx                           | . | . | . | Y[^3] | Y | Y | Y | . | Y | . | . | . | . | Y |
 |whois.nic.name                         | . | . | . | Y[^1] | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.nc                           | N | Y | N | Y | Y | Y | Y | Y | Y | N | Y | N | N | Y |
-|whois.nic.net.nf                       | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
-|whois.nic.net.ng                       | . | . | . | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.net.nf                       | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.net.ng                       | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.net.sa                       | . | . | . | Y[^3] | Y | Y | Y | N | N | . | . | . | . | Y |
-|whois.nic.net.sb                       | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.net.sb                       | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.nu                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.org.uy                       | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.pr                           | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | N |
@@ -131,7 +131,7 @@
 |whois.nic.st                           | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | N |
 |whois.nic.sn [^2]                      | N | Y | N | Y[^3] | Y | Y | Y | N | N | Y | Y | Y | Y | N |
 |whois.nic.tel                          | . | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.nic.tl                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.tl                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.tm [^2]                      | N | Y | N | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
 |whois.nic.tr                           | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.nic.travel                       | . | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
@@ -148,7 +148,7 @@
 |whois.register.bg                      | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.register.com                     | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.registro.br                      | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.registry.gy                      | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.registry.gy                      | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.registry.hm                      | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.registry.in                      | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.registry.om                      | N | Y | N | Y[^1] | Y | Y | N | N | N | Y | Y | N | Y | Y |
@@ -166,7 +166,7 @@
 |whois.tcinet.ru                        | . | Y | N | Y[^3] | Y | Y | Y | N | Y | Y | N | Y | N | Y |
 |whois.thnic.co.th                      | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.tld.ee                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | Y | Y | Y | N | Y |
-|whois.tld.sy                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.tld.sy                           | . | Y | Y | Y | Y | Y | Y | N | Y | Y | . | . | . | Y |
 |whois.tonic.to [^2]                    | N | N | N | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
 |whois.tucows.com                       | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.tznic.or.tz                      | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
@@ -174,7 +174,7 @@
 |whois.usp.ac.fj                        | . | . | . | Y[^3] | Y | Y | N | N | Y | . | . | . | . | Y |
 |whois.za.net                           | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.za.org                           | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
-|whois1.nic.bi                          | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois1.nic.bi                          | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 
 
 [^1]: Returning Array<String>
