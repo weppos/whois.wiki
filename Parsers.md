@@ -75,7 +75,7 @@
 |whois.nic.ac                           | N | Y | N | Y | Y | Y | N | N | Y | N | Y | N | N | Y |
 |whois.nic.af                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.ag                           | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.nic.as                           | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | Y |
+|whois.nic.as                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.asia                         | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.am                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.at                           | . | . | . | Y[^3] | Y | Y | N | Y | N | . | . | . | . | Y |
