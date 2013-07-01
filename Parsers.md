@@ -98,6 +98,7 @@
 |whois.nic.gov                          | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.gd                           | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.gs                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.hn                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.ht                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.hu [^2]                      | ?                                                     |
 |whois.nic.im                           | . | . | . | Y[^3] | Y | Y | Y | N | N | . | . | . | . | Y |
