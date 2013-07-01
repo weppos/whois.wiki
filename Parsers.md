@@ -144,7 +144,7 @@
 |whois.norid.no                         | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | . |
 |whois.org.za [^2]                      | N | N | N | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
 |whois.pandi.or.id                      | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.pnina.ps                         | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
+|whois.pnina.ps                         | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.pir.org [^2]                     | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.register.bg                      | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.register.com                     | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
