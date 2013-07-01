@@ -48,7 +48,7 @@
 |whois.eu.org                           | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | N |
 |whois.eu                               | . | Y | N | Y | Y | Y | N | N | N | Y | N | N | Y | Y |
 |whois.fi                               | . | . | . | Y[^1] | Y | Y | Y | N | Y | . | . | . | . | Y |
-|whois.gg                               | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
+|whois.gg                               | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.godaddy.com                      | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.gov.za                           | . | . | . | Y[^3] | Y | Y | Y | N | N | . | . | . | . | N |
 |whois.hkirc.hk                         | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
