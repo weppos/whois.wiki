@@ -6,3 +6,4 @@ Does your app use the *Whois* gem? Add it to the list below! Please maintain alp
 * [RoboDomain](https://www.robodomain.com/)
 * [RoboWhois](http://www.robowhois.com/)
 * [SERP Scan](http://serpscan.com)
+* [Swiftype.com](https://swiftype.com/)
