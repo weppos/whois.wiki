@@ -8,3 +8,4 @@ Does your app use the *Whois* gem? Add it to the list below! Please maintain alp
 * [RoboWhois](http://www.robowhois.com/)
 * [SERP Scan](http://serpscan.com)
 * [Swiftype.com](https://swiftype.com/)
+* [WebPageAnalyse](http://www.webpageanalyse.com)
