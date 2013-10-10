@@ -93,6 +93,7 @@
 |whois.nic.dm                           | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.dz                           | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.ec                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.nic.es                           | . | Y | N | Y | Y | Y | Y | N | Y | . | Y | N | N | Y |
 |whois.nic.fr                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | Y | Y | Y | Y |
 |whois.nic.gl                           | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.gov                          | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | N |
