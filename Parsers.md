@@ -183,7 +183,7 @@
 |whois.markmonitor.com                  | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.networksolutions.com             | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.register.com                     | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
-|whois.tucows.com                       | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.gandi.net                        | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 
 [^1]: Returning Array<String>
 [^2]: Additional properties
