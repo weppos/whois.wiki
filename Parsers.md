@@ -1,3 +1,5 @@
+## ccTLD & gTLD parsers
+
 | parser | disclaimer | domain | domain_id | status | available? | supported? | created_on | updated_on | expires_on | registrar | registrant | admin | technical | nameservers |
 |---------------------------------------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |jobswhois.verisign-grs.com             | Y | Y | N | Y[^1] | Y | Y | Y | Y | Y | Y | . | . | . | Y |
@@ -41,15 +43,12 @@
 |whois.dot.tk                           | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.dotmobiregistry.net              | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.dotpostregistry.net              | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.dreamhost.com                    | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.educause.edu                     | Y | Y | N | Y | Y | Y | Y | Y | Y | N | Y | Y | Y | Y |
 |whois.eenet.ee                         | . | . | . | Y | Y | Y | Y | Y | N | . | . | . | . | Y |
-|whois.enom.com                         | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.eu.org                           | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | N |
 |whois.eu                               | . | Y | N | Y | Y | Y | N | N | N | Y | N | N | Y | Y |
 |whois.fi                               | . | . | . | Y[^1] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.gg                               | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
-|whois.godaddy.com                      | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.gov.za                           | . | . | . | Y[^3] | Y | Y | Y | N | N | . | . | . | . | N |
 |whois.hkirc.hk                         | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.iam.net.ma                       | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | . |
@@ -62,7 +61,6 @@
 |whois.jprs.jp                          | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.kenic.or.ke                      | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.kr                               | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.markmonitor.com                  | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.meregistry.net                   | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.meridiantld.net                  | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.monic.mo                         | N | Y | N | Y] | Y | Y | N | N | N | Y | N | N | N | Y |
@@ -70,7 +68,6 @@
 |whois.nic.mg                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.na-nic.com.na                    | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.netcom.cm                        | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
-|whois.networksolutions.com             | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.nic-se.se                        | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ac                           | N | Y | N | Y | Y | Y | N | N | Y | N | Y | N | N | Y |
 |whois.nic.af                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
@@ -148,7 +145,6 @@
 |whois.pnina.ps                         | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.pir.org [^2]                     | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.register.bg                      | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
-|whois.register.com                     | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.registro.br                      | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.registry.gy                      | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.registry.hm                      | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
@@ -170,7 +166,6 @@
 |whois.tld.ee                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | Y | Y | Y | N | Y |
 |whois.tld.sy                           | . | Y | Y | Y | Y | Y | Y | N | Y | Y | . | . | . | Y |
 |whois.tonic.to [^2]                    | N | N | N | Y[^3] | Y | Y | N | N | N | N | N | N | N | N |
-|whois.tucows.com                       | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.tznic.or.tz                      | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.ua                               | . | Y | N | Y | Y | Y | N | Y | Y | N | N | Y | Y | Y |
 |whois.usp.ac.fj                        | . | . | . | Y[^3] | Y | Y | N | N | Y | . | . | . | . | Y |
@@ -178,6 +173,17 @@
 |whois.za.org                           | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois1.nic.bi                          | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 
+## Thin parsers
+
+| parser | disclaimer | domain | domain_id | status | available? | supported? | created_on | updated_on | expires_on | registrar | registrant | admin | technical | nameservers |
+|---------------------------------------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|whois.dreamhost.com                    | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.enom.com                         | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
+|whois.godaddy.com                      | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.markmonitor.com                  | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.networksolutions.com             | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
+|whois.register.com                     | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
+|whois.tucows.com                       | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 
 [^1]: Returning Array<String>
 [^2]: Additional properties
