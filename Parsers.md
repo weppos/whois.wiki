@@ -178,7 +178,7 @@
 | parser | disclaimer | domain | domain_id | status | available? | supported? | created_on | updated_on | expires_on | registrar | registrant | admin | technical | nameservers |
 |---------------------------------------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |whois.dreamhost.com                    | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.enom.com                         | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
+|whois.enom.com                         | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.godaddy.com                      | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.markmonitor.com                  | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.networksolutions.com             | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
