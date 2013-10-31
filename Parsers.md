@@ -77,6 +77,7 @@
 |whois.nic.am                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.at                           | . | . | . | Y[^3] | Y | Y | N | Y | N | . | . | . | . | Y |
 |whois.nic.bo                           | . | Y | Y | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | N |
+|whois.nic.bo                           | N | Y | N | Y | Y | Y | Y | Y | N | N | Y | N | N | Y |
 |whois.nic.cc                           | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | . | . | . | N |
 |whois.nic.cd                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.ch                           | . | . | . | Y[^3] | Y | Y | N | N | N | . | . | . | . | Y |
