@@ -117,10 +117,10 @@
 |whois.nic.mx                           | . | . | . | Y[^3] | Y | Y | Y | . | Y | . | . | . | . | Y |
 |whois.nic.name                         | . | . | . | Y[^1] | Y | Y | N | N | N | . | . | . | . | N |
 |whois.nic.nc                           | N | Y | N | Y | Y | Y | Y | Y | Y | N | Y | N | N | Y |
-|whois.nic.net.nf                       | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.net.ng                       | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.net.sa                       | . | . | . | Y[^3] | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.nic.net.sb                       | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
+|whois.nic.nf                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.nu                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.org.uy                       | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | Y |
 |whois.nic.pr                           | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | N |
