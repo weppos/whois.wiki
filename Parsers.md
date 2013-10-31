@@ -63,7 +63,6 @@
 |whois.jprs.jp                          | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.kenic.or.ke                      | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.kr                               | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.meregistry.net                   | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.meridiantld.net                  | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.monic.mo                         | N | Y | N | Y] | Y | Y | N | N | N | Y | N | N | N | Y |
 |whois.museum                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
@@ -111,6 +110,7 @@
 |whois.nic.lv                           | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.nic.ly                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.md                           | N | Y | N | Y[^3] | Y | Y | Y | N | Y | N | Y | N | N | Y |
+|whois.nic.me                           | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.nic.mg                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.ms                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.mu                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
