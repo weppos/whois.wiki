@@ -60,7 +60,7 @@
 |whois.je                               | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.jprs.jp                          | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.kenic.or.ke                      | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
-|whois.kr                               | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
+|whois.kr                               | . | . | . | Y | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.meregistry.net                   | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.meridiantld.net                  | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.monic.mo                         | N | Y | N | Y] | Y | Y | N | N | N | Y | N | N | N | Y |
