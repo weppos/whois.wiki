@@ -53,6 +53,8 @@
 |whois.hkirc.hk                         | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.iam.net.ma                       | . | . | . | Y[^3] | Y | Y | Y | Y | N | . | . | . | . | . |
 |whois.iana.org                         | ?                                                     |
+|whois.iis.nu                           | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.iis.se                           | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.in.ua                            | . | . | . | Y[^3] | Y | Y | N | Y | Y | . | . | . | . | Y |
 |whois.isnic.is                         | . | . | . | Y[^3] | Y | Y | Y | N | Y | . | . | . | . | Y |
 |whois.isoc.org.il                      | . | . | . | Y[^3] | Y | Y | N | Y | N | . | . | . | . | Y |
@@ -68,7 +70,6 @@
 |whois.nic.mg                           | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.na-nic.com.na                    | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.netcom.cm                        | . | Y | N | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
-|whois.nic-se.se                        | . | . | . | Y[^3] | Y | Y | Y | Y | Y | . | . | . | . | Y |
 |whois.nic.ac                           | N | Y | N | Y | Y | Y | N | N | Y | N | Y | N | N | Y |
 |whois.nic.af                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.ag                           | Y | Y | Y | Y[^1] | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
