@@ -99,7 +99,7 @@
 |whois.nic.gs                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.hn                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
 |whois.nic.ht                           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | . | . | . | Y |
-|whois.nic.hu [^2]                      | ?                                                     |
+|whois.nic.hu                           | Y | Y | N | Y | Y | Y | Y | N | N | N | N | N | N | N |
 |whois.nic.im                           | . | . | . | Y[^3] | Y | Y | Y | N | N | . | . | . | . | Y |
 |whois.nic.io                           | N | Y | N | Y | Y | Y | N | N | Y | N | Y | N | N | Y |
 |whois.nic.ir                           | . | . | . | Y[^3] | Y | Y | N | Y | N | . | . | . | . | Y |
