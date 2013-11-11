@@ -179,6 +179,7 @@
 
 | parser | disclaimer | domain | domain_id | status | available? | supported? | created_on | updated_on | expires_on | registrar | registrant | admin | technical | nameservers |
 |---------------------------------------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|whois.1und1.info                       | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.ascio.com                        | . | . | . | . | . | . | . | . | . | . | . | . | . | . |
 |whois.comlaude.com                     | . | . | . | . | . | . | . | . | . | . | . | . | . | . |
 |whois.dreamhost.com                    | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
