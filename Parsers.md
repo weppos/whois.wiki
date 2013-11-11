@@ -186,10 +186,11 @@
 |whois.gandi.net                        | Y | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.godaddy.com                      | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.markmonitor.com                  | . | . | . | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-|whois.networksolutions.com             | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
+|whois.networksolutions.com             | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.register.com                     | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.rrpproxy.net                     | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 |whois.schlund.info                     | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+|whois.tucows.com                       | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.udag.net                         | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 |whois.yoursrs.com                      | . | . | . | . | . | . | . | . | . | . | . | . | . | . |
 
