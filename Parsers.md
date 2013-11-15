@@ -200,7 +200,3 @@
 | whois.tucows.com           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 | whois.udag.net             | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 | whois.yoursrs.com          | . | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
-
-[^1]: Returning Array<String>
-[^2]: Additional properties
-[^3]: Returning unstandardized value (#5)
