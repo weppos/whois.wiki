@@ -1,5 +1,6 @@
 Does your app use the *Whois* gem? Add it to the list below! Please maintain alphabetical order.
 
+* [BoaJobs - Job site](http://www.boajobs.com/)
 * [DNSimple](https://dnsimple.com/)
 * [Edicy](http://www.edicy.com/)
 * [GitHub Enterprise Website](https://enterprise.github.com)
