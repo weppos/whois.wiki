@@ -199,4 +199,5 @@
 | whois.schlund.info         | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 | whois.tucows.com           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 | whois.udag.net             | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| whois.wildwestdomains.com  ||
 | whois.yoursrs.com          | . | Y | N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
