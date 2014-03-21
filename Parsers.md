@@ -187,6 +187,7 @@
 | whois.1und1.info           | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 | whois.ascio.com            | Y | Y | N | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 | whois.comlaude.com         | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
+| whois.corporatedomains.com  ||
 | whois.dreamhost.com        | . | . | . | N | Y | Y | Y | N | Y | Y | Y | Y | Y | Y |
 | whois.enom.com             | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 | whois.gandi.net            | . | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
