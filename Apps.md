@@ -10,4 +10,5 @@ Does your app use the *Whois* gem? Add it to the list below! Please maintain alp
 * [SERP Scan](http://serpscan.com)
 * [Swiftype.com](https://swiftype.com/)
 * [targetpattern.com](https://targetpattern.com/)
+* [ThreatSim](https://threatsim.com/)
 * [WebPageAnalyse](http://www.webpageanalyse.com)
