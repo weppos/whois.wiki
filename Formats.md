@@ -1,4 +1,4 @@
-Unfortunately, due to the lack of a global standard, each WHOIS server requires a specific parser.
+Unfortunately, due to the lack of a global standard, WHOIS server responses have different formats and each format requires a specific parser.
 
 ## Format descriptions
 ### Routing Policy Specification Language ([RPSL](https://tools.ietf.org/html/rfc2622))
